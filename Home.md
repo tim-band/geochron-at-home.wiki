@@ -27,7 +27,7 @@ We use Django REST Framework's SimpleJWT integration for the API authentication.
 
 # Fission Track Counting functionality
 
-Fission Track Counting is implemented as a JavaScript front-end written on top of jQuery, Leaflet (a framework for displaying maps as layers of bitmaps with markers and lines on top; we awkwardly map latitude and longitude onto y and x pixel co-ordinates of the crystal images), Buttons, noUiSlider, and Select. It uses jQuery `ajax` calls to interact with the Django server's endpoints to fetch images and pass back the positions of the identified fission tracks.
+Fission Track Counting is implemented as a JavaScript front-end written on top of (amongst other libraries) jQuery and Leaflet (a framework for displaying maps as layers of bitmaps with markers and lines on top; we awkwardly map latitude and longitude onto y and x pixel co-ordinates of the crystal images). It uses jQuery `ajax` calls to interact with the Django server's endpoints to fetch images and pass back the positions of the identified fission tracks.
 
 # Uploading crystal images
 
