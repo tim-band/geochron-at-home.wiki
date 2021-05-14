@@ -36,3 +36,5 @@ The original way this worked was that the images lived in files on a server. A s
 This is limiting because it requires that uploaders have access to a shell on the server, so it limits it to highly trusted parties. It also prevents the front end from being scaled up across multiple machines should we need to, makes backing up the database difficult and complicates the code. However, it does save us from having to think about if and how Nginx should cache the images as it naturally serves them directly from the hard drive without the database's involvement.
 
 Now we have `Grain`, `Region` and `Vertex` tables in the database to hold the grain information which will make uploading and downloading via any future API simpler.
+
+The script still works, but are modified to use the new database structure.
